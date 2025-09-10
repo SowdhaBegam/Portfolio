@@ -61,7 +61,7 @@ export default function HeroSection() {
             transition={{ duration: 0.8, delay: 0.8 }}
           >
             <EnhancedButton variant="neon" size="xl" className="animate-glow-pulse">
-              <a 
+               <a 
                 href={`mailto:${email}`}
                 style={{ display: 'flex', alignItems: 'center', color: 'inherit', textDecoration: 'none' }}
               >

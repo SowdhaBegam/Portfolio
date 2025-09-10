@@ -1,54 +1,47 @@
-# Welcome to your Lovable project
+# Sowdha Begam S Portfolio
 
-## Project info
 
-**URL**: https://lovable.dev/projects/6a9c302b-c03b-43a4-a334-9d0138423184
+## About
 
-## How can I edit this code?
+This is my personal portfolio website, designed and developed by me, Sowdha Begam S. It showcases my skills, projects, experience, education, certifications, and achievements. The site is fully responsive and features interactive UI elements, 3D backgrounds, and a contact form.
 
-There are several ways of editing your application.
+## How to run locally
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/6a9c302b-c03b-43a4-a334-9d0138423184) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+To run this project on your local machine:
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+git clone https://github.com/SowdhaBegam/portfolio.git
+cd portfolio
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## Technologies Used
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- Three.js & @react-three/fiber
+- shadcn-ui
 
-**Use GitHub Codespaces**
+## Features
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- Modern, responsive design
+- Animated and 3D backgrounds
+- Project showcase with images and details
+- Experience, education, certifications, and achievements
+- Contact form (Formspree integration)
+- Social links
+
+## Deployment
+
+You can deploy this site using Vercel, Netlify, or any static hosting provider. Just push your code to GitHub and connect your repo to your chosen platform.
+
+## License
+
+This project is open source and available under the MIT License.
 
 ## What technologies are used for this project?
 
@@ -60,14 +53,19 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
+
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/6a9c302b-c03b-43a4-a334-9d0138423184) and click on Share -> Publish.
+You can deploy this project using platforms like Vercel, Netlify, or GitHub Pages:
 
-## Can I connect a custom domain to my Lovable project?
+- Push your code to GitHub.
+- Connect your repository to your chosen hosting provider.
+- Follow their instructions to deploy your site.
 
-Yes, you can!
+## Can I connect a custom domain?
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Yes! Most hosting platforms allow you to connect a custom domain.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+- Go to your hosting provider's dashboard.
+- Find the domain settings and add your custom domain.
+- Follow the platform's instructions for DNS setup and verification.
